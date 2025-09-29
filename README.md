@@ -43,7 +43,7 @@ A modern Vue.js 3 application that provides an intuitive interface for convertin
 
 ```bash
 # Clone the repository
-git clone <repository-url>
+git clone https://github.com/rrtxt/Option-To-Prompt-FE.git
 cd OptionToPrompt/FE
 
 # Install dependencies
